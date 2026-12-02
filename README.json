@@ -216,10 +216,10 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2026-11-29T12:41:36Z",
-            "open_issues": 246,
+            "open_issues": 248,
             "owner": "react-navigation",
             "repo": "react-navigation",
-            "stars": 24529,
+            "stars": 24530,
             "topics": [
               "navigation",
               "react",
@@ -271,7 +271,7 @@
             "open_issues": 15,
             "owner": "bamlab",
             "repo": "react-native-flipper-performance-monitor",
-            "stars": 599,
+            "stars": 598,
             "topics": [
               "flipper",
               "performance",
@@ -451,7 +451,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:55:11.293Z",
+    "last_updated": "2026-12-02T14:37:59.962Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome plugins for the Flipper debugging tool",
